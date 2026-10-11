@@ -1,9 +1,10 @@
 {
   "name": "Performance Block 1",
-  "short_name": "Block 1",
-  "start_url": "./index.html",
+  "short_name": "Workout",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#f4f5f7",
   "theme_color": "#111827",
-  "description": "Strength + aerobic base workout tracker"
+  "description": "Cycle 1 Block 1 strength and aerobic workout tracker"
 }
