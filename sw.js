@@ -1,4 +1,4 @@
-const CACHE_NAME = 'performance-block1-2026-10-12-v1';
+const CACHE_NAME = 'performance-block1-2026-10-19-v1';
 const STATIC_ASSETS = ['./', './index.html', './manifest.webmanifest'];
 
 self.addEventListener('install', event => {
